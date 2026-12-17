@@ -12,6 +12,13 @@ The function can be repurposed in various ways. For use cases exactly like the e
     - **perfume_exampleWorkbook.xlsm**: Excel workbook containing example dataset of perfumes and their notes. The "Source" field (column F) calls GetSourceFromColor.
 - **README.md**: This documentation.
 
+## Importing a .bas file into Excel
+To import the .bas file, containing the GetSourceFromColor function, into an Excel workbook, follow these steps:        
+1. In Excel, open the VBA editor by navigating to the **Developer** tab and selecting "Visual Basic" (if you don't see the Developer tab, go to File > Options > Customize Ribbon), OR, on Windows, use the shortcut **Alt+F11**.
+2. Ensure the workbook to which you want to apply the function is selected in the **"Project - VBAProject"** pane on the left.
+3. Open the **File** menu and select **Import file...**
+4. In the new window, navigate to where you have saved **GetSourceFromColor.bas** and open the file.
+
 ## Contributors
 * Summer Mengarelli (smengare@nd.edu) authored the GetSourceFromColor function and created this repository.
 * You are welcome to suggest changes or to contribute new versions of the function here.
